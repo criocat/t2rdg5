@@ -1,0 +1,12 @@
+# Python
+.venv/
+.local/
+__pycache__/
+.ruff_cache/
+
+# Input data and local runs
+/public_dataset.zip
+/data/
+/artifacts/
+/logs/
+/answer.csv
